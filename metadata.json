@@ -1,0 +1,6 @@
+{
+  "name": "Al-Zikr (الذِّكْر)",
+  "description": "Your Journey with the Quran Begins Here. An online Quran teaching and class scheduling platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
